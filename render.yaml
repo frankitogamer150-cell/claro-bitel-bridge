@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: claro-bitel-bridge
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    envVars:
+      - key: PORT
+        value: 3001
+      - key: CELULAR_API_SECRET
+        sync: false
